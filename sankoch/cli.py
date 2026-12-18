@@ -9,9 +9,6 @@ import typer
 from rich.console import Console
 from rich.table import Table
 
-from benchmarks.tasks import build_task, train_task_model
-from reports.html_report import generate_html_report
-from sankoch.analyze.graph import extract_model_graph
 from sankoch.controller_sim.controller import LadderRung
 from sankoch.controller_sim.scenarios import (
     ScenarioName,
@@ -19,7 +16,6 @@ from sankoch.controller_sim.scenarios import (
     run_controller_simulation,
     run_static_baseline,
 )
-from sankoch.cost.surrogate import SurrogateCostModel
 from sankoch.export.bundle import (
     build_signed_bundle,
     generate_signing_keypair,
@@ -27,10 +23,7 @@ from sankoch.export.bundle import (
 from sankoch.export.bundle import (
     verify_bundle as verify_sbundle_file,
 )
-from sankoch.profile.backends import SimulatorBackend
 from sankoch.profile.device import list_device_profiles, load_device_profile
-from sankoch.search.nsga2 import run_nsga2_search
-from sankoch.verify.verifier import verify_candidate
 
 app = typer.Typer(
     name="sankoch",
@@ -101,6 +94,14 @@ def compress(
     seed: int = typer.Option(42, "--seed"),
 ) -> None:
     """Run offline surrogate training, NSGA-II search, verification, and HTML report."""
+    from benchmarks.tasks import build_task, train_task_model
+    from reports.html_report import generate_html_report
+    from sankoch.analyze.graph import extract_model_graph
+    from sankoch.cost.surrogate import SurrogateCostModel
+    from sankoch.profile.backends import SimulatorBackend
+    from sankoch.search.nsga2 import run_nsga2_search
+    from sankoch.verify.verifier import verify_candidate
+
     prof = load_device_profile(device)
     bundle = build_task(task, seed=seed)
     teacher = train_task_model(bundle, epochs=8, seed=seed)

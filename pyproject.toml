@@ -33,7 +33,7 @@ dev = [
 sankoch = "sankoch.cli:app"
 
 [tool.setuptools.packages.find]
-include = ["sankoch*"]
+include = ["sankoch*", "benchmarks*", "reports*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
