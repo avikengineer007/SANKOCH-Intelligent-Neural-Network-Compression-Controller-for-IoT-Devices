@@ -1,0 +1,149 @@
+{
+  "method": "nsga2",
+  "device": "rp2040",
+  "task": "kws",
+  "wall_time_s": 3.214,
+  "real_measurements_used": 0,
+  "num_evaluated": 16,
+  "num_pareto": 6,
+  "pareto_front": [
+    {
+      "candidate_id": "g0_3",
+      "pruning_ratios": {
+        "stem.0": 0.7,
+        "dw1.3": 0.7,
+        "dw2.3": 0.7
+      },
+      "bit_widths": {
+        "stem.0": 4,
+        "dw1.0": 4,
+        "dw1.3": 4,
+        "dw2.0": 4,
+        "dw2.3": 4,
+        "fc": 4
+      },
+      "accuracy": 0.6667,
+      "latency_ms": 1.5926,
+      "energy_mj": 0.3316,
+      "flash_bytes": 8840,
+      "peak_ram_bytes": 5760,
+      "naive_ram_bytes": 8818,
+      "feasible": true
+    },
+    {
+      "candidate_id": "g1_2",
+      "pruning_ratios": {
+        "stem.0": 0.5,
+        "dw1.3": 0.7,
+        "dw2.3": 0.7
+      },
+      "bit_widths": {
+        "stem.0": 8,
+        "dw1.0": 4,
+        "dw1.3": 4,
+        "dw2.0": 4,
+        "dw2.3": 4,
+        "fc": 4
+      },
+      "accuracy": 0.7708,
+      "latency_ms": 1.77,
+      "energy_mj": 0.3544,
+      "flash_bytes": 9058,
+      "peak_ram_bytes": 6528,
+      "naive_ram_bytes": 10354,
+      "feasible": true
+    },
+    {
+      "candidate_id": "g1_4",
+      "pruning_ratios": {
+        "stem.0": 0.5,
+        "dw1.3": 0.7,
+        "dw2.3": 0.5
+      },
+      "bit_widths": {
+        "stem.0": 6,
+        "dw1.0": 6,
+        "dw1.3": 4,
+        "dw2.0": 4,
+        "dw2.3": 4,
+        "fc": 6
+      },
+      "accuracy": 0.9458,
+      "latency_ms": 1.9031,
+      "energy_mj": 0.3905,
+      "flash_bytes": 9375,
+      "peak_ram_bytes": 6528,
+      "naive_ram_bytes": 10796,
+      "feasible": true
+    },
+    {
+      "candidate_id": "g0_2",
+      "pruning_ratios": {
+        "stem.0": 0.5,
+        "dw1.3": 0.5,
+        "dw2.3": 0.5
+      },
+      "bit_widths": {
+        "stem.0": 6,
+        "dw1.0": 6,
+        "dw1.3": 6,
+        "dw2.0": 6,
+        "dw2.3": 6,
+        "fc": 6
+      },
+      "accuracy": 1.0,
+      "latency_ms": 2.9304,
+      "energy_mj": 0.5653,
+      "flash_bytes": 10265,
+      "peak_ram_bytes": 8192,
+      "naive_ram_bytes": 12876,
+      "feasible": true
+    },
+    {
+      "candidate_id": "g0_4",
+      "pruning_ratios": {
+        "stem.0": 0.0,
+        "dw1.3": 0.7,
+        "dw2.3": 0.5
+      },
+      "bit_widths": {
+        "stem.0": 6,
+        "dw1.0": 6,
+        "dw1.3": 8,
+        "dw2.0": 4,
+        "dw2.3": 8,
+        "fc": 4
+      },
+      "accuracy": 1.0,
+      "latency_ms": 3.1824,
+      "energy_mj": 0.6368,
+      "flash_bytes": 10324,
+      "peak_ram_bytes": 10240,
+      "naive_ram_bytes": 14892,
+      "feasible": true
+    },
+    {
+      "candidate_id": "g1_5",
+      "pruning_ratios": {
+        "stem.0": 0.5,
+        "dw1.3": 0.25,
+        "dw2.3": 0.25
+      },
+      "bit_widths": {
+        "stem.0": 8,
+        "dw1.0": 8,
+        "dw1.3": 4,
+        "dw2.0": 8,
+        "dw2.3": 8,
+        "fc": 8
+      },
+      "accuracy": 1.0,
+      "latency_ms": 4.52,
+      "energy_mj": 0.9257,
+      "flash_bytes": 12496,
+      "peak_ram_bytes": 10240,
+      "naive_ram_bytes": 15980,
+      "feasible": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Nordic nRF52840 (ARM Cortex-M4F, BLE SoC)
+# Note: energy_per_mac_nj, power, and thermal numbers are approximate and should be verified against datasheets / board measurements.
+name: nrf52840
+arch: cortex-m4
+flash_bytes: 1048576       # 1 MB internal flash
+ram_bytes: 262144          # 256 KB SRAM
+cpu_mhz: 64
+has_fpu: true
+has_simd: true
+supported_dtypes:
+  - fp32
+  - int8
+  - int6
+  - int4
+energy_per_mac_nj:         # approximate
+  fp32: 7.0
+  int8: 1.5
+  int6: 1.3
+  int4: 1.1
+idle_power_mw: 1.5         # approximate (BLE low-power idle)
+active_power_mw: 22.0      # approximate
+thermal_limit_c: 85.0
+battery_mah: 500.0         # Coin cell / small LiPo
+voltage: 3.0
+latency_budget_ms: 150.0

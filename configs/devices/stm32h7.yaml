@@ -1,0 +1,25 @@
+# STM32H7 (ARM Cortex-M7 with DP-FPU + DSP)
+# Note: energy_per_mac_nj, power, and thermal numbers are approximate and should be verified against datasheets / board measurements.
+name: stm32h7
+arch: cortex-m7
+flash_bytes: 2097152       # 2 MB internal flash
+ram_bytes: 1048576         # 1 MB SRAM
+cpu_mhz: 480
+has_fpu: true
+has_simd: true             # Cortex-M7 DSP SIMD
+supported_dtypes:
+  - fp32
+  - int8
+  - int6
+  - int4
+energy_per_mac_nj:         # approximate
+  fp32: 3.2
+  int8: 0.65
+  int6: 0.55
+  int4: 0.45
+idle_power_mw: 20.0        # approximate
+active_power_mw: 260.0     # approximate
+thermal_limit_c: 85.0
+battery_mah: 1500.0
+voltage: 3.3
+latency_budget_ms: 35.0

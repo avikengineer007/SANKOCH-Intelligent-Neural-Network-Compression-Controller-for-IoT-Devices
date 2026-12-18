@@ -1,0 +1,24 @@
+# Raspberry Pi RP2040 (Dual Cortex-M0+, no hardware FPU)
+# Note: energy_per_mac_nj, power, and thermal numbers are approximate and should be verified against datasheets / board measurements.
+name: rp2040
+arch: cortex-m0+
+flash_bytes: 2097152       # 2 MB QSPI flash (Pico)
+ram_bytes: 262144          # 264 KB SRAM (conservative 256 KB usable)
+cpu_mhz: 133
+has_fpu: false
+has_simd: false
+supported_dtypes:
+  - int8
+  - int6
+  - int4
+energy_per_mac_nj:         # approximate
+  fp32: 28.0               # soft-float fallback penalty
+  int8: 2.2
+  int6: 1.9
+  int4: 1.6
+idle_power_mw: 6.0         # approximate
+active_power_mw: 95.0      # approximate
+thermal_limit_c: 85.0
+battery_mah: 1000.0
+voltage: 3.3
+latency_budget_ms: 100.0

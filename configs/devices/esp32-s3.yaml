@@ -1,0 +1,25 @@
+# ESP32-S3 (Xtensa LX7 dual-core, vector instructions)
+# Note: energy_per_mac_nj, power, and thermal numbers are approximate and should be verified against datasheets / board measurements.
+name: esp32-s3
+arch: xtensa-lx7
+flash_bytes: 8388608       # 8 MB external QSPI flash (common devkit)
+ram_bytes: 524288          # 512 KB internal SRAM (excluding optional PSRAM)
+cpu_mhz: 240
+has_fpu: true
+has_simd: true             # PIE vector extensions
+supported_dtypes:
+  - fp32
+  - int8
+  - int6
+  - int4
+energy_per_mac_nj:         # approximate
+  fp32: 4.5
+  int8: 0.9
+  int6: 0.75
+  int4: 0.6
+idle_power_mw: 15.0        # approximate (light sleep / idle)
+active_power_mw: 180.0     # approximate
+thermal_limit_c: 85.0
+battery_mah: 1200.0
+voltage: 3.3
+latency_budget_ms: 50.0

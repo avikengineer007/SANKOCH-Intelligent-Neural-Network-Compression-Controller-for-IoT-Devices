@@ -1,0 +1,25 @@
+# Raspberry Pi Class (Cortex-A53/A72 tier, NEON SIMD)
+# Note: energy_per_mac_nj, power, and thermal numbers are approximate and should be verified against datasheets / board measurements.
+name: rpi-class
+arch: cortex-a53
+flash_bytes: 67108864      # 64 MB model budget on SD/eMMC
+ram_bytes: 67108864        # 64 MB tensor arena / model RAM budget
+cpu_mhz: 1500
+has_fpu: true
+has_simd: true             # ARM NEON
+supported_dtypes:
+  - fp32
+  - int8
+  - int6
+  - int4
+energy_per_mac_nj:         # approximate
+  fp32: 1.2
+  int8: 0.35
+  int6: 0.30
+  int4: 0.25
+idle_power_mw: 1200.0      # approximate
+active_power_mw: 3200.0    # approximate
+thermal_limit_c: 80.0
+battery_mah: 5000.0
+voltage: 5.0
+latency_budget_ms: 20.0
